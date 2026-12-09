@@ -380,8 +380,8 @@ Chiudere il task quando tutte le attività sono state completate."""
 # ============================================================
 
 def genera_task_02(
-    sam,
-    data_fine_piu_uno):
+    sam,
+    data_fine_piu_uno):
     giorno, mese, anno = data_fine_piu_uno.split("/")
     data_expire = f"{mese}/{giorno}/{anno} 00:00"
 
