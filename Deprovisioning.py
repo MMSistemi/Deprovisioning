@@ -386,7 +386,6 @@ def genera_task_02(
     data_expire = f"{mese}/{giorno}/{anno} 00:00"
 
     return f"""Ciao,
-
 si richiede per l'utenza {sam}:
 
 1. Da svolgere ASAP:
