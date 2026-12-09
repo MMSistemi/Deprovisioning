@@ -379,12 +379,11 @@ Chiudere il task quando tutte le attività sono state completate."""
 # GENERAZIONE TASK 02
 # ============================================================
 
-def genera_task_02(
-    sam,
-    data_fine_piu_uno):
-        giorno, mese, anno = data_fine_piu_uno.split("/")
-        data_expire = f"{mese}/{giorno}/{anno} 00:00"
+def genera_task_02(sam, data_fine_piu_uno):
+    giorno, mese, anno = data_fine_piu_uno.split("/")
+    data_expire = f"{mese}/{giorno}/{anno} 00:00"
     return f"""Ciao,
+  
     si richiede per l'utenza {sam}:
 
 1. Da svolgere ASAP:
