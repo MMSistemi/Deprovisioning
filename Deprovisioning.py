@@ -380,15 +380,18 @@ Chiudere il task quando tutte le attività sono state completate."""
 # ============================================================
 
 def genera_task_02(
-    sam,
-    data_fine_piu_uno
+    sam,
+    data_fine_piu_uno
 ):
-    return f"""Ciao,
+    giorno, mese, anno = data_fine_piu_uno.split("/")
+    data_expire = f"{mese}/{giorno}/{anno} 00:00"
+
+    return f"""Ciao,
 
 si richiede per l'utenza {sam}:
 
 1. Da svolgere ASAP:
-- Impostare su AD, nel campo "ExpireDate", il valore "{data_fine_piu_uno}"
+- Impostare su AD, nel campo "ExpireDate", il valore "{data_expire}"
 
 2. Il giorno {data_fine_piu_uno}:
 
