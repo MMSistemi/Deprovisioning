@@ -384,8 +384,8 @@ def genera_task_02(
     data_fine_piu_uno):
         giorno, mese, anno = data_fine_piu_uno.split("/")
         data_expire = f"{mese}/{giorno}/{anno} 00:00"
-return f"""Ciao,
-si richiede per l'utenza {sam}:
+    return f"""Ciao,
+    si richiede per l'utenza {sam}:
 
 1. Da svolgere ASAP:
 - Impostare su AD, nel campo "ExpireDate", il valore "{data_expire}"
